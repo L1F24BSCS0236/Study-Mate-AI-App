@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "An all-in-one student productivity application with AI learning assistant, study planner, Pomodoro, attendance tracker, CGPA calculator, rich notes, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
