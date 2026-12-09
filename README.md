@@ -94,9 +94,3 @@ Developed as an academic/portfolio project. Google AI Studio is referenced in th
 ---
 
 <div align="center"><sub>Built to explore responsible AI integration and practical Android engineering.</sub></div>
-
-## 🌐 Personal developer portfolio
-
-The responsive developer portfolio for **M. Maarij Iqbal** is stored in [`docs/index.html`](docs/index.html), with styles, interactions, visual assets and a browser-based test workflow. It features selected Android and web applications and a placeholder for verified Coursera / NDG Linux Essentials credentials.
-
-**Publication status:** The source is in GitHub; GitHub Pages must be enabled before the website URL is advertised. See [portfolio publishing instructions](docs/PORTFOLIO_SETUP.md) for the `main` / `docs` configuration and the subsequent LinkedIn steps.
