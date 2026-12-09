@@ -16,7 +16,7 @@
 
 StudyMate AI is a student-focused Android project designed to bring academic planning, self-study and AI-assisted explanations into one interface. It combines local productivity features with an integration to Google's hosted Gemini model. **It does not train a proprietary machine-learning model.**
 
-> **Project status:** Portfolio prototype / ongoing development. The repository currently lacks several standard root Gradle project files; a clean build has **not** been verified from this snapshot. Authentication and API-key handling also need work before production use.
+> **Project status:** Portfolio prototype / ongoing development. A [build recovery branch](../../tree/maintenance/android-build-recovery) proposes the missing root Gradle configuration and Android manifest. The wrapper JAR and a verified clean Android build are still pending; see [build setup notes](docs/BUILD_SETUP.md) in that branch. Authentication and API-key handling also need work before production use.
 
 ## Features
 

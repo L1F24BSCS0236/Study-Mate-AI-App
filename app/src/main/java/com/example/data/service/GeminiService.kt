@@ -39,7 +39,7 @@ class GeminiService {
         }
 
         try {
-            val url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$key"
+            val url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
             
             val requestJson = JSONObject()
             val contentsArray = JSONArray()
@@ -55,7 +55,6 @@ class GeminiService {
 
             // System instruction if provided
             if (systemInstruction != null) {
-                val configObj = JSONObject()
                 val systemInstructionObj = JSONObject()
                 val siPartsArray = JSONArray()
                 val siPartObj = JSONObject()
@@ -70,6 +69,7 @@ class GeminiService {
             
             val request = Request.Builder()
                 .url(url)
+                .header("x-goog-api-key", key)
                 .post(body)
                 .build()
 
