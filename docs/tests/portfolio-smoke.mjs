@@ -33,6 +33,8 @@ async function checkPage(label, width, height) {
   }
   const dimensions = await page.evaluate(() => ({ body: document.body.scrollWidth, viewport: document.documentElement.clientWidth }));
   assert.ok(dimensions.body <= dimensions.viewport + 1, label + " has horizontal overflow " + JSON.stringify(dimensions));
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
+  await page.waitForTimeout(1100); // Let entrance transitions settle before visual QA.
   await page.screenshot({ path: "portfolio-" + label + ".png", fullPage: true });
   await page.close();
   console.log("PASS " + label + ": headings, project filters, theme, responsive width and screenshot");
