@@ -4,7 +4,7 @@ import { pathToFileURL } from "node:url";
 import { chromium } from "playwright";
 
 const base = pathToFileURL(path.resolve("docs/index.html")).href;
-const browser = await chromium.launch({ headless: true, args: ["--no-sandbox"] });
+const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--no-sandbox"] });
 const collected = [];
 async function checkPage(label, width, height) {
   const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: 1 });
