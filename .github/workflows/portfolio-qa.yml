@@ -24,8 +24,6 @@ jobs:
         run: node --check docs/portfolio.js
       - name: Install Playwright
         run: npm install --no-save --no-audit --no-fund playwright
-      - name: Install Chromium test dependencies
-        run: npx playwright install --with-deps chromium
       - name: Exercise desktop and mobile portfolio
         run: node docs/tests/portfolio-smoke.mjs
       - name: Store responsive screenshots
